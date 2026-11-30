@@ -1,6 +1,6 @@
 ---
 title: Designing View Transitions
-date: 2026-11-23
+date: 2026-11-30
 venue: web.dev
 canonical: https://web.dev/articles/designing-view-transitions
 author: james
@@ -14,13 +14,13 @@ tags:
   - Link
   - CSS
   - HTML
-  - JS
+  - JavaScript
 related_tag: HTML
 summary: |
- Designing the view transitions on your site
- can add polish and usabilty by adding cues about
- how content is repositioned as a user
- goes through your application.
+  Designing the view transitions on your site
+  can add polish and usability by adding cues about
+  how content is repositioned as a user
+  goes through your application.
 ---
 
 {% import 'embed.macros.njk' as embed %}
@@ -40,14 +40,14 @@ somewhere in between can be jarring.
 - Where should I use view transitions?
 - Whole page versus partial transitions
 - Transitioning specific elements
-- Fallback Strategies
-- Implementation Checklist
+- Fallback strategies
+- Implementation checklist
 
 ## The demo where we put it all together
 
 {{ embed.codepen(
   id="GgmJMMZ",
-  title="Interest Invokers Delays",
+  title="View transitions on specific elements",
   user="web-dot-dev"
 )}}
 
