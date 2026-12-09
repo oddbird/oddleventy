@@ -160,6 +160,6 @@ have been positive. If it continues to work well, we'll likely remove
 the referral-blocking code entirely.
 
 If you use Google Analytics, how have you tackled the problem of spam
-infecting your data? Let us know via [Twitter]!
+infecting your data? Let us know via [Bluesky]!
 
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/

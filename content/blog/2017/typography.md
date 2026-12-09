@@ -336,7 +336,7 @@ first hand-drawn alphabet from fifth grade.
 
 OddBird loves typography, and we’re big fans of sharing resources. What
 font sites do you use? What is your favorite tool or method for typeface
-pairing? Let’s talk web typography on [Twitter].
+pairing? Let’s talk web typography on [Bluesky].
 Typography nerds unite!
 
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/

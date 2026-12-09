@@ -47,8 +47,8 @@ detailed instructions for how to do just that. Anticipating the bugs for
 us, Paul includes various workarounds.
 
 Have you used this approach? Did it work? Let us know by sending us a
-message via [Twitter].
+message via [Bluesky].
 
-  [Twitter]: https://twitter.com/oddbird
+  [Bluesky]: https://bsky.app/profile/oddbird.dev/
 
 ### [Performant Parallaxing &gt;][Performant Parallaxing]

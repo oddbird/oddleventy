@@ -286,12 +286,12 @@ to the top and try refreshing the page.
 
 As always, we want to know what your favorite web tools are for playing with
 color. Have you tried XD? What did you think? Let us know
-via [Twitter].
+via [Bluesky].
 
 [Adobe Experience Design]: https://www.adobe.com/products/xd.html
 [Susy]: /susy/
 [Miriam]: /authors/miriam/
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
 
 ### Bonus - Color Palette Inspiration
 

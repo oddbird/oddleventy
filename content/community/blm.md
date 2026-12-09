@@ -119,5 +119,5 @@ ownership.
 
 **We are not neutral.**
 
-[twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
 [email]: mailto:birds@oddbird.net

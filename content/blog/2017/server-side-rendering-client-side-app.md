@@ -248,7 +248,7 @@ installment in this series.
 
 How have you tackled the problem of wiring up a single-page application
 with server-side rendering? What are we missing, or where could we
-improve our methods? Drop us a line via [Twitter]!
+improve our methods? Drop us a line via [Bluesky]!
 
 [behavior]: https://marionettejs.com/docs/v3.1.0/marionette.behavior.html
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/

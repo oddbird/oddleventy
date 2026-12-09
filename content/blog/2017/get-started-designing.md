@@ -118,7 +118,7 @@ sketches, and to play with colors, typography, and layout. XD is also an
 excellent tool for working out how users will flow through the content.
 
 What design tools and tutorials have you found most useful? I’d love to
-hear your recommendations. Join the conversation on [Twitter].
+hear your recommendations. Join the conversation on [Bluesky].
 
 [Adobe Experience Design]: https://www.adobe.com/products/xd.html
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
