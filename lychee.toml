@@ -48,4 +48,5 @@ exclude = [
   '^https://www\.adobe\.com/',
   '^https://blog\.bitsrc\.io/',
   '^https://deardesignstudent\.com/',
+  '^https://unsplash\.com/',
 ]

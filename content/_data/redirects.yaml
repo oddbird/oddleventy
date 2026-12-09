@@ -92,10 +92,15 @@
   to: /2019/03/26/thunder-nerds/
 - from: /podcasts/versioning/
   to: /2016/10/18/versioning/
+# Unpublished Views on Vue episodes
 - from: /podcasts/vov-040/
-  to: /2018/12/04/vov-040/
+  to: /tags/podcast/
 - from: /podcasts/vov-068/
-  to: /2019/07/02/vov-068/
+  to: /tags/podcast/
+- from: /2018/12/04/vov-040/
+  to: /tags/podcast/
+- from: /2019/07/02/vov-068/
+  to: /tags/podcast/
 
 - from: /mozdev/
   to: /tags/mozilla-developer-channel/

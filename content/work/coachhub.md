@@ -18,8 +18,6 @@ people:
     venue: *client
 date: 2014-04-24
 end: 2016-08-31
-links:
-  site: https://coachhub.resilienceboost.com/
 tags:
   - _post
   - Case Study

@@ -47,6 +47,6 @@ use both research and experience to create the best results.
 How do you use research to help you make design decisions? Let us know by
 sending us a message via [Twitter].
 
-[Sarah Parmenter]: https://www.sazzy.co.uk/
+[Sarah Parmenter]: https://x.com/sazzy
 [video]: https://vimeo.com/120804557
 [Twitter]: https://twitter.com/oddbird

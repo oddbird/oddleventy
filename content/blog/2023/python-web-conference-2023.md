@@ -80,7 +80,7 @@ the highlights:
   alternative to the [Azure Resource Manager (ARM)
   templates](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/overview)
   that are currently used to define Azure resources.
-- [NubesGen](https://nubesgen.com/) -- Easily generate Terraform and Bicep
+- [NubesGen](https://github.com/microsoft/NubesGen) -- Easily generate Terraform and Bicep
   templates for your project. Automate your infrastructure using GitOps best
   practices with GitHub Actions.
 

@@ -23,7 +23,6 @@ events:
     end: 2022-11-08
     slug: 2022-jamstack
     slides: https://slides.oddbird.net/queries-units/jamstack22/
-    video: https://youtu.be/uumZV98zHt8
     media: &jam
       youtube: uumZV98zHt8
   - venue: W3C Developer Meetup

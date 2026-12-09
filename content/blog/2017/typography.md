@@ -197,7 +197,7 @@ her pairings work well together.
   src='blog/2017/typography/carriedils.jpg'
 ) }}
 
-[Carrie Dils]: https://carriedils.com/typekit-font-pairings/
+[Carrie Dils]: https://web.archive.org/web/20240618120554/https://carriedils.com/typekit-font-pairings/
 
 ## Step 3 – Test Typography and Pairings in Context
 
@@ -235,7 +235,7 @@ with a twist.
 Browse our full element collages in our [Behind the Scenes post].
 
 [WebAIM]: https://webaim.org/techniques/fonts/
-[Vox Product’s]: https://product.voxmedia.com/2013/1/24/5426808/an-inside-peek-into-the-polygon-design-process
+[Vox Product’s]: https://web.archive.org/web/20251007013152/https://product.voxmedia.com/2013/1/24/5426808/an-inside-peek-into-the-polygon-design-process
 [Birds]: /about/
 [Behind the Scenes post]: /2016/11/04/branding-type/
 

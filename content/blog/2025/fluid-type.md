@@ -98,7 +98,7 @@ can cause accessibility issues
 if we're not careful.
 So keep an eye on the warnings
 that Utopia provides,
-or jump over to [fluid.style](https://fluid.style)
+or jump over to [fluid.style](https://web.archive.org/web/20251212172314/https://fluid.style/type)
 to test the page-zoom capabilities
 of any fluid calculation.
 {% endcallout %}
