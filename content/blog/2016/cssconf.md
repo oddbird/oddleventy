@@ -283,7 +283,7 @@ Keith also provides more detail on using viewport-relative `vw` units
 for your root font-size. Hint: they work great inside `calc()`, but
 provide terrible results on their own.
 
-- [Keith Grant Slides](https://keithjgrant.com/talks/stop-thinking-in-pixels/)
+- [Keith Grant Slides](https://web.archive.org/web/20230922112034/https://keithjgrant.com/talks/stop-thinking-in-pixels/)
 - [Keith Grant Video](https://youtu.be/XanhwddQ-PM)
 
 [Keith J. Grant]: https://twitter.com/keithjgrant

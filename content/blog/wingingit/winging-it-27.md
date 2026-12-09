@@ -17,7 +17,7 @@ summary: |
   The second annual CSS is Awesome Game was a heated battle
   between a few of our favorite CSS professionals including
   [Adam Argyle](https://nerdy.dev),
-  [Cassondra Roberts](https://allons-y.llc),
+  [Cassondra Roberts](https://allons-y.studio/),
   [Dave Rupert](https://daverupert.com), and
   [Miriam Suzanne](https://www.oddbird.net/authors/miriam/).
   If you love CSS as much as we do,
@@ -43,7 +43,7 @@ summary: |
 CSS nerd, creator of VisBug, open-props.style, gradient.style, transition.style
 & more.
 
-### [Cassondra Roberts](https://allons-y.llc)
+### [Cassondra Roberts](https://allons-y.studio/)
 
 Founder of Allons-Y Consulting and CSS Working Group invited expert specializing
 in design systems that scale without the chaos. She works remotely from

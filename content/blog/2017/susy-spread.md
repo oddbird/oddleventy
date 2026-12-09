@@ -180,8 +180,8 @@ you use padding gutters, there's a good chance you don't need Susy.
 More about that in my next post. Until then: Happy coding!
 
 Keep an eye out for the Susy3 release, coming soon! Follow us on
-[Twitter], or [contact us] online.
+[Bluesky], or [contact us] online.
 We're excited to hear from you!
 
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
 [contact us]: /contact/

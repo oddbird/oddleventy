@@ -316,8 +316,7 @@ bottom of the activity box.
 For this core user experience interaction, our designers fleshed out the
 proposal further with a cross between a sketch and an interactive
 mockup. The blue boxes below represent click targets and demonstrate the
-user flow between activity list, data, and collapsed views. Play with
-the interactive [InVision sketch].
+user flow between activity list, data, and collapsed views.
 
 {{ embed.figure(
   data=[{
@@ -326,8 +325,6 @@ the interactive [InVision sketch].
   }],
   class='extend-large'
 ) }}
-
-[InVision sketch]: https://projects.invisionapp.com/share/YC8PAW1K3
 
 ### Hi-Fi Mockup
 

@@ -68,7 +68,7 @@ orgs:
       to support our folks and end systems of pretrial detention
       and ultimately mass incarceration.
   - title: Black Visions Collective
-    url: https://www.blackvisionsmn.org/
+    url: https://blvmn.org/
     icon: icons/fist
     text: |
       believes in a future
@@ -118,6 +118,3 @@ speaking opportunities, mentorship, decision-making, and shared
 ownership.
 
 **We are not neutral.**
-
-[twitter]: https://twitter.com/oddbird
-[email]: mailto:birds@oddbird.net

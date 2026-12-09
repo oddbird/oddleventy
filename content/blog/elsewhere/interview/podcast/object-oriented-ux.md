@@ -2,7 +2,6 @@
 title: Bridging Development and Design
 venue: The Object-Oriented UX Podcast
 date: 2021-11-11
-canonical: https://www.ooux.com/resources/episode025
 author: sondra
 image:
   src: blog/elsewhere/ooux.jpg

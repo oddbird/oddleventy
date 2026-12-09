@@ -89,7 +89,7 @@ work easier. We’ll continue supporting the community in myriad ways,
 through [donations], [sponsorships][donations], writing, and [speaking].
 And, just as you’ve reached out to us, we’ll reach out to you with
 client referrals and project collaborations of all kinds. You can find us on
-[Twitter] or test out our shiny new [contact form]. See that contact
+[Bluesky] or test out our shiny new [contact form]. See that contact
 link at the bottom of every page? That’s intentional. We want to be in
 conversation with you.
 
@@ -103,7 +103,7 @@ past clients so new clients know what to expect.
 
 [donations]: /about/#sponsorships-and-donations
 [speaking]: /talks/
-[Twitter]: https://twitter.com/OddBird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
 [contact form]: /contact/
 
 ## User Stories

@@ -50,7 +50,7 @@ instructions. If you're that person who's always asking why, she's even
 provided a special toggle for you!
 
 Have some color theories of your own? Let's discuss. Send us a message
-via [Twitter].
+via [Bluesky].
 
 [speaker]: /2017/01/31/css-day/#color-theory-for-people-who-code-svg-and-css-by-natalya-shelburne
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/

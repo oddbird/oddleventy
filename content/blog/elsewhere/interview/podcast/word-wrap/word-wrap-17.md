@@ -17,9 +17,4 @@ summary: |
   named CSS colors,
   how much we like eating cookies,
   and other wild tangents.
-audio: https://media.transistor.fm/083970c3/0806ab68.mp3
 ---
-
-{% import "embed.macros.njk" as embed %}
-
-{{ embed.audio(audio) }}

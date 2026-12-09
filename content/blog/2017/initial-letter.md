@@ -152,6 +152,6 @@ The following CodePen demo is available in Safari only:
 <script async src="https://production-assets.codepen.io/assets/embed/ei.js"></script>
 
 We'd love to see how you use `initial-letter` in your design. Send us a
-message via [Twitter].
+message via [Bluesky].
 
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/

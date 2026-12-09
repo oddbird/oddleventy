@@ -276,6 +276,6 @@ to see how the polyfill is used.
 Cascade layers are a game changer, and we hope that with this new polyfill
 you're excited and ready to start using them in your CSS.
 
-Have you already started using cascade layers and/or the new polyfill? Tweet
-[@OddBird](https://twitter.com/oddbird) and tell us all about it, especially if
+Have you already started using cascade layers and/or the new polyfill? Message
+[@OddBird](https://bsky.app/profile/oddbird.dev/) and tell us all about it, especially if
 you have feedback, questions, or suggestions!

@@ -379,7 +379,7 @@ our style guides – but your milage will almost certainly vary.
 
 How have you handled site configuration and documentation in your projects? How
 would you improve on our map solution? We'd love to hear your thoughts on
-[Twitter], or through our [handy contact form]. Happy coding!
+[Bluesky], or through our [handy contact form]. Happy coding!
 
 [export all that data to JSON]: https://github.com/oddbird/sass-json-export
 [SassDoc]: http://sassdoc.com
@@ -387,5 +387,5 @@ would you improve on our map solution? We'd love to hear your thoughts on
 [OddSite config]: https://github.com/oddbird/oddsite/tree/master/static/sass/config
 [see the generated docs]: /styleguide/
 [Codepen]: https://codepen.io/
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
 [handy contact form]: /contact/

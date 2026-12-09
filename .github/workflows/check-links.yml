@@ -69,7 +69,25 @@ jobs:
           # Match the exact title, without `--search` (which lags behind)
           issue=$(gh issue list --state open --limit 1000 --json number,title --jq 'map(select(.title == env.ISSUE_TITLE))[0].number // empty')
 
-          if [ "$EXIT_CODE" = 0 ]; then
+          # List each broken URL once, however many pages link to it. Skip
+          # HTTP/2 protocol errors: some servers (e.g. YouTube) send them to
+          # GitHub's runners for links that work, so they are not a sign of a
+          # broken link.
+          touch links.md
+          if [ "$EXIT_CODE" != 0 ]; then
+            jq -r '
+              [(.error_map, .timeout_map) | to_entries[] | .key as $page | .value[]
+                | {url, page: $page, status: (.status.code // .status.details // .status.text | tostring)}]
+              | group_by(.url)[]
+              | (map(.page) | unique) as $pages
+              | (map(.status | select(test("cached") | not))[0] // .[0].status) as $status
+              | select($status | test("HTTP/2 protocol error") | not)
+              | "- <\(.[0].url)> (\($status | sub("( -|[.]) .*"; ""))) on \($pages | length) page(s), e.g. <https://www.oddbird.net\($pages[0] | ltrimstr("_site") | rtrimstr("index.html"))>"
+            ' lychee/out.json > links.md
+          fi
+          count=$(wc -l < links.md | tr -d ' ')
+
+          if [ "$count" = 0 ]; then
             echo "No broken external links found." >> "$GITHUB_STEP_SUMMARY"
             if [ -n "$issue" ]; then
               gh issue close "$issue" --comment "No broken links found in $RUN_URL"
@@ -77,16 +95,6 @@ jobs:
             exit 0
           fi
 
-          # List each broken URL once, however many pages link to it
-          jq -r '
-            [(.error_map, .timeout_map) | to_entries[] | .key as $page | .value[]
-              | {url, page: $page, status: (.status.code // .status.details // .status.text | tostring)}]
-            | group_by(.url)[]
-            | (map(.page) | unique) as $pages
-            | (map(.status | select(test("cached") | not))[0] // .[0].status) as $status
-            | "- <\(.[0].url)> (\($status | sub("( -|[.]) .*"; ""))) on \($pages | length) page(s), e.g. <https://www.oddbird.net\($pages[0] | ltrimstr("_site") | rtrimstr("index.html"))>"
-          ' lychee/out.json > links.md
-          count=$(wc -l < links.md | tr -d ' ')
           {
             echo "$count broken external links, found by the [Check Links workflow]($RUN_URL)."
             echo "Fix or remove each link, or add it to \`exclude\` in \`lychee.toml\` if it is a false positive."

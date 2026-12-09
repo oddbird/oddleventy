@@ -199,7 +199,7 @@ perhaps different from what we've always done in the past.
 - [Flexbox Defense]
 - [Flexbox Patterns]
 
-[Stacy’s Flexbox Bookmark Collection]: https://raindrop.io/collection/1328630
+[Stacy’s Flexbox Bookmark Collection]: https://whats.raindrop.page/flexbox-1328630
 [Codrops CSS Flexbox Reference]: https://tympanus.net/codrops/css_reference/flexbox/
 [CSS-Tricks Guide to Flexbox]: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 [Flexbox Froggy]: https://flexboxfroggy.com/
@@ -215,7 +215,7 @@ perhaps different from what we've always done in the past.
 - [Get Ready for CSS Grid Layout]
 - [CSS Grid Layout CodePen Collection]
 
-[Stacy’s CSS Grid Layout Bookmark Collection]: https://raindrop.io/collection/1295293
+[Stacy’s CSS Grid Layout Bookmark Collection]: https://whats.raindrop.page/css-grid-layout-1295293
 [Grid by Example]: https://gridbyexample.com/
 [Jen Simmons Labs]: https://labs.jensimmons.com/
 [Should I Use Grid or Flexbox]: https://rachelandrew.co.uk/archives/2016/03/30/should-i-use-grid-or-flexbox/

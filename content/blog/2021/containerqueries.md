@@ -312,7 +312,7 @@ Follow these steps to get started experimenting and making your own demos:
 - Restart the browser.
 
 The OddBird team would love to see what you come up with. Tag us on
-[Twitter](https://twitter.com/OddBird) with a link to whatever you create. In
+[Bluesky](https://bsky.app/profile/oddbird.dev/) with a link to whatever you create. In
 the meantime, check out our collection of demos on
 [CodePen](https://codepen.io/collection/XQrgJo?grid_type=grid&sort_by=item_created_at&sort_order=desc)
 for inspiration.

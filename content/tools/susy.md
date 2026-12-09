@@ -131,9 +131,6 @@ you’ll never have to pore over the documentation
 or spend hours searching through Stack Overflow
 to figure out how to make Susy work ever again.
 
-[Get the first seven chapters for free][]!
-
 [Zell Liew]: https://zellwk.com/
-[Get the first seven chapters for free]: https://learnsusy.zellwk.com/
 
 {% endcall %}

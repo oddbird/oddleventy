@@ -27,11 +27,11 @@ in the open – sharing our thoughts while we work.
 - **Feedback and Conversation:** Join our open Slack channel^[_The OddFriends
     Slack channel is no longer available._] for front-row access to the process.
     Ask us questions, provide feedback, and hang-out with us along the way. You
-    can also talk to us on [Twitter].
+    can also talk to us on [Bluesky].
 - **Live Site and Open Code:** Follow our progress here and on
     [Github].
 
-[Twitter]: https://twitter.com/oddbird
+[Bluesky]: https://bsky.app/profile/oddbird.dev/
 [Github]: https://github.com/oddbird/oddsite/
 
 ## What is Open Design?
