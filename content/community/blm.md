@@ -118,6 +118,3 @@ speaking opportunities, mentorship, decision-making, and shared
 ownership.
 
 **We are not neutral.**
-
-[Bluesky]: https://bsky.app/profile/oddbird.dev/
-[email]: mailto:birds@oddbird.net
