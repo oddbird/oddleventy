@@ -16,6 +16,15 @@
     behind the Python programming language and PyCon US,
     devoted to creating the conditions
     for Python and the Python community to grow and thrive.
+- name: Django Girls
+  url: https://djangogirls.org/
+  type: sponsorships
+  years: 2015--2026
+  description: |
+    is a non-profit organization
+    and a community that empowers and helps women
+    to organize free, one-day programming workshops
+    by providing tools, resources and support.
 - name: Python Web Conference
   url: https://2023.pythonwebconf.com/
   type: sponsorships
@@ -31,15 +40,90 @@
     is a six-day international conference
     for the community by the community
     about the Django web framework.
-- name: Django Girls
-  url: https://djangogirls.org/
-  type: donations
-  years: 2015--2025
+- name: Women Who Startup
+  url: https://www.womenwhostartup.com/
+  type: sponsorships
+  years: 2017
   description: |
-    is a non-profit organization
-    and a community that empowers and helps women
-    to organize free, one-day programming workshops
-    by providing tools, resources and support.
+    is a global community that connects and empowers
+    women in tech and business.
+- name: Django Under the Hood
+  url: https://djangounderthehood.com/
+  type: sponsorships
+  years: 2015
+  description: |
+    is an exciting Django conference full of deep,
+    detailed talks and amazing opportunities
+    to shape the future of Django.
+- name: SassConf
+  url: https://twitter.com/sassconf
+  type: sponsorships
+  years: 2013--2015
+  description: |
+    brings together a far-flung community of front-end developers,
+    designers, architects, and web enthusiasts
+    who dream of building a better web.
+    Besides being active participants in the Sass community,
+    we love the thoughtfulness and dedication to diversity
+    that the SassConf organizers bring to the community.
+- name: PyLadies
+  url: https://pyladies.com/
+  type: sponsorships
+  years: 2012, 2014, 2015
+  description: |
+    is an international mentorship group
+    with a focus on helping more women become active participants
+    and leaders in the Python open source community.
+- name: PyCon
+  url: https://us.pycon.org/
+  type: sponsorships
+  years: 2013, 2014
+  description: |
+    is the largest annual gathering
+    for the people who use and develop
+    the open source Python programming language.
+- name: Ada Initiative
+  url: https://adainitiative.org/
+  type: sponsorships
+  years: 2012, 2013
+  description: |
+    supported women in open technology and culture
+    through activities such as producing codes of conduct
+    and anti-harassment policies,
+    advocating for gender diversity,
+    and teaching ally skills.
+
+- name: NDN Collective
+  url: https://ndncollective.org/
+  type: donations
+  years: 2025--2026
+  description: |
+    is an Indigenous-led organization
+    dedicated to building Indigenous power.
+    Through organizing, activism, philanthropy,
+    grantmaking, capacity-building and narrative change,
+    they are creating sustainable solutions
+    on Indigenous terms.
+- name: National Immigrant Justice Center
+  url: https://immigrantjustice.org/
+  type: donations
+  years: 2026
+  description: |
+    defends the rights of immigrants,
+    refugees, and asylum seekers
+    by providing legal consultations and representation
+    for low-income immigrants
+    seeking a wide range of immigration legal relief.
+- name: James W. Loewen Foundation
+  url: https://jameswloewenfoundation.org/
+  type: donations
+  years: 2026
+  description: |
+    supports the investigation and teaching
+    of racism’s hidden history
+    and its implications for democracy and society,
+    as well as productive public engagement
+    with these challenging histories and legacies.
 - name: TransTech
   url: https://transtechsocial.org/
   type: donations
@@ -52,17 +136,6 @@
     dedicated to empowering
     trans, lesbian, gay, bisexual, queer people and allies
     with practical, career-ready skills.
-- name: NDN Collective
-  url: https://ndncollective.org/
-  type: donations
-  years: 2025
-  description: |
-    is an Indigenous-led organization
-    dedicated to building Indigenous power.
-    Through organizing, activism, philanthropy,
-    grantmaking, capacity-building and narrative change,
-    they are creating sustainable solutions
-    on Indigenous terms.
 - name: Sacred Storm Buffalo
   url: https://sacredstormbuffalo.org/
   type: donations
@@ -205,32 +278,6 @@
   description: |
     is the leading nonprofit organization
     defending civil liberties in the digital world.
-- name: Women Who Startup
-  url: https://www.womenwhostartup.com/
-  type: sponsorships
-  years: 2017
-  description: |
-    is a global community that connects and empowers
-    women in tech and business.
-- name: Django Under the Hood
-  url: https://djangounderthehood.com/
-  type: sponsorships
-  years: 2015
-  description: |
-    is an exciting Django conference full of deep,
-    detailed talks and amazing opportunities
-    to shape the future of Django.
-- name: SassConf
-  url: https://twitter.com/sassconf
-  type: sponsorships
-  years: 2013--2015
-  description: |
-    brings together a far-flung community of front-end developers,
-    designers, architects, and web enthusiasts
-    who dream of building a better web.
-    Besides being active participants in the Sass community,
-    we love the thoughtfulness and dedication to diversity
-    that the SassConf organizers bring to the community.
 - name: Thunder Valley Community Development Corporation
   url: https://www.thundervalley.org/
   type: donations
@@ -239,28 +286,6 @@
     is a Lakota-run, grassroots Community Development Corporation
     that is building a community for systemic change
     on the Pine Ridge Reservation in South Dakota.
-- name: PyLadies
-  url: https://pyladies.com/
-  type: donations
-  years: 2012, 2014, 2015
-  description: |
-    is an international mentorship group
-    with a focus on helping more women become active participants
-    and leaders in the Python open source community.
-- name: PyCon
-  url: https://us.pycon.org/
-  type: sponsorships
-  years: 2013, 2014
-  description: |
-    is the largest annual gathering
-    for the people who use and develop
-    the open source Python programming language.
-- name: The Mixin
-  url: https://twitter.com/theMixinSF
-  type: sponsorships
-  years: 2015
-  description: |
-    is a San Francisco Sass front-end meetup.
 - name: COSOLA-MACILE
   type: donations
   years: 2013, 2014
@@ -268,13 +293,3 @@
     is a non-profit organization
     focused on K-12 STEM education
     in less advantaged communities.
-- name: Ada Initiative
-  url: https://adainitiative.org/
-  type: donations
-  years: 2012, 2013
-  description: |
-    supported women in open technology and culture
-    through activities such as producing codes of conduct
-    and anti-harassment policies,
-    advocating for gender diversity,
-    and teaching ally skills.
